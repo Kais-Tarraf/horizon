@@ -547,7 +547,7 @@
   }
 
   .form-btn {
-    @apply rounded-lg border border-bankGradient bg-bank-gradient font-semibold text-white shadow-form!;
+    @apply rounded-lg border border-bankGradient bg-bank-gradient-blue font-semibold text-white shadow-form!;
     font-size: 16px;
     line-height: 24px;
   }
